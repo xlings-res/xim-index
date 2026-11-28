@@ -183,7 +183,7 @@
       "format_version": 1,
       "index_version": "96b853e5",
       "index_name": "xim",
-      "generated_at": "2026-11-28T17:42:14Z",
+      "generated_at": "2026-11-28T23:00:35Z",
       "source_commit": "96b853e5f10b0aec943eb4da2008c6db219c71e5",
       "artifact": {
         "name": "xim-index-96b853e5.tar.gz",
@@ -199,7 +199,7 @@
       "history": [
         {
           "index_version": "96b853e5",
-          "generated_at": "2026-11-28T17:42:14Z",
+          "generated_at": "2026-11-28T23:00:35Z",
           "artifact": {
             "name": "xim-index-96b853e5.tar.gz",
             "sha256": "94f558a0032eb1f91eb595fb40aef3c58f4a8b6d5ff4539b7bd055381351db8f",
