@@ -181,14 +181,14 @@
     },
     "xim": {
       "format_version": 1,
-      "index_version": "8f37e8fa",
+      "index_version": "5dbd6caf",
       "index_name": "xim",
-      "generated_at": "2026-12-04T18:22:51Z",
-      "source_commit": "8f37e8fae4895b857151cf4af64247d9dad7ac24",
+      "generated_at": "2026-12-04T19:06:23Z",
+      "source_commit": "5dbd6cafdd1d1f6ca63b16e6e56fabf310760b2c",
       "artifact": {
-        "name": "xim-index-8f37e8fa.tar.gz",
-        "sha256": "7fce9b19cfc90546cf965e54102a9f86b50e6d16eecf110c65f56ab38d3ea629",
-        "size": 3515057
+        "name": "xim-index-5dbd6caf.tar.gz",
+        "sha256": "da1b3a6dba3a865772b979fa9dc79581b77a24ae78e0270caf30ebaedddfdfbd",
+        "size": 3558021
       },
       "requires": {
         "xlings": {
@@ -197,6 +197,20 @@
       },
       "signature": null,
       "history": [
+        {
+          "index_version": "5dbd6caf",
+          "generated_at": "2026-12-04T19:06:23Z",
+          "artifact": {
+            "name": "xim-index-5dbd6caf.tar.gz",
+            "sha256": "da1b3a6dba3a865772b979fa9dc79581b77a24ae78e0270caf30ebaedddfdfbd",
+            "size": 3558021
+          },
+          "requires": {
+            "xlings": {
+              "min": "2026.10.10.2"
+            }
+          }
+        },
         {
           "index_version": "8f37e8fa",
           "generated_at": "2026-12-04T18:22:51Z",
@@ -287,20 +301,6 @@
           "artifact": {
             "name": "xim-index-93717998.tar.gz",
             "sha256": "80f4f9d40cb8c081779abb4f32087bfd5d484027299fd25eb06043765e39b87b",
-            "size": 3449204
-          },
-          "requires": {
-            "xlings": {
-              "min": "2026.10.10.2"
-            }
-          }
-        },
-        {
-          "index_version": "e829dd17",
-          "generated_at": "2026-12-04T02:44:21Z",
-          "artifact": {
-            "name": "xim-index-e829dd17.tar.gz",
-            "sha256": "7947341ac28c10d32a782758faddfebe3ccc0f7f0b38ff2dcf9b74e7b75344d3",
             "size": 3449204
           },
           "requires": {
