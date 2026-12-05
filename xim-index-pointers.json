@@ -181,22 +181,36 @@
     },
     "xim": {
       "format_version": 1,
-      "index_version": "2026.12.5.2",
+      "index_version": "3618c31f",
       "index_name": "xim",
-      "generated_at": "2026-12-05T06:37:43Z",
-      "source_commit": "45246cf0c7632ab59ce1b723e6277ebc7ec2e527",
+      "generated_at": "2026-12-05T10:44:49Z",
+      "source_commit": "3618c31f32c92e2ad69d8c8ce0dbf0539d51529d",
       "artifact": {
-        "name": "xim-index-2026.12.5.2.tar.gz",
-        "sha256": "3430a79f46e4bcee5313f01fe2ce5f930a596a686f7063f5efdac7e8d8389063",
-        "size": 3732398
+        "name": "xim-index-3618c31f.tar.gz",
+        "sha256": "fc7127cd8dd154bd5b140c4c2a172882795a685da96cfb164ea4b7a4ccf3eb99",
+        "size": 3775659
       },
       "requires": {
         "xlings": {
-          "min": "2026.10.10.2"
+          "min": "2026.12.5.1"
         }
       },
       "signature": null,
       "history": [
+        {
+          "index_version": "3618c31f",
+          "generated_at": "2026-12-05T10:44:49Z",
+          "artifact": {
+            "name": "xim-index-3618c31f.tar.gz",
+            "sha256": "fc7127cd8dd154bd5b140c4c2a172882795a685da96cfb164ea4b7a4ccf3eb99",
+            "size": 3775659
+          },
+          "requires": {
+            "xlings": {
+              "min": "2026.12.5.1"
+            }
+          }
+        },
         {
           "index_version": "2026.12.5.2",
           "generated_at": "2026-12-05T06:37:43Z",
@@ -288,20 +302,6 @@
             "name": "xim-index-12921ad0.tar.gz",
             "sha256": "534c50186bc66547ead6687bc89799f79b53adb6088c9dc294afb384e4ab0794",
             "size": 3688415
-          },
-          "requires": {
-            "xlings": {
-              "min": "2026.10.10.2"
-            }
-          }
-        },
-        {
-          "index_version": "acc737aa",
-          "generated_at": "2026-12-04T22:58:15Z",
-          "artifact": {
-            "name": "xim-index-acc737aa.tar.gz",
-            "sha256": "0fa611bf30e681d168f2f7fec45533dc3cab4a99659365cbd0c359efd71e25e9",
-            "size": 3685613
           },
           "requires": {
             "xlings": {
