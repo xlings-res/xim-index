@@ -3,18 +3,27 @@
   "indexes": {
     "awesome": {
       "format_version": 1,
-      "index_version": "16f5927",
+      "index_version": "2026.12.5.3",
       "index_name": "awesome",
-      "generated_at": "2026-12-05T10:50:58Z",
+      "generated_at": "2026-12-05T19:29:19Z",
       "source_commit": "16f5927f070df4c0f93e2b3e0d41103a145ecd28",
       "artifact": {
-        "name": "xim-index-awesome-16f5927.tar.gz",
-        "sha256": "5ebc898c8c10cfcc84ae026e7a337446b1ff9f230d861fd98f299d5eb4733cce",
-        "size": 10681
+        "name": "xim-index-awesome-2026.12.5.3.tar.gz",
+        "sha256": "61c45764768d0bb736d2ba7d3db0852bd2d877ae69328ca3b21585505a533749",
+        "size": 10799
       },
       "requires": {},
       "signature": null,
       "history": [
+        {
+          "index_version": "2026.12.5.3",
+          "generated_at": "2026-12-05T19:29:19Z",
+          "artifact": {
+            "name": "xim-index-awesome-2026.12.5.3.tar.gz",
+            "sha256": "61c45764768d0bb736d2ba7d3db0852bd2d877ae69328ca3b21585505a533749",
+            "size": 10799
+          }
+        },
         {
           "index_version": "16f5927",
           "generated_at": "2026-12-05T10:50:58Z",
@@ -77,33 +86,33 @@
             "sha256": "cdf745628ecb1f733adf2ae8d69c86168728fc68c355b4f764e8a03f72b7b083",
             "size": 10738
           }
-        },
-        {
-          "index_version": "2026.11.17.2",
-          "generated_at": "2026-11-17T13:38:04Z",
-          "artifact": {
-            "name": "xim-index-awesome-2026.11.17.2.tar.gz",
-            "sha256": "cba8aeae199160720d3f2b01ae522d8075e76329523a94f89aafce4d62b0a0e3",
-            "size": 10741
-          }
         }
       ],
       "history_truncated": false
     },
     "d2x": {
       "format_version": 1,
-      "index_version": "ccc5ac1",
+      "index_version": "2026.12.5.3",
       "index_name": "d2x",
-      "generated_at": "2026-12-05T10:52:07Z",
+      "generated_at": "2026-12-05T19:29:19Z",
       "source_commit": "ccc5ac1078565367b66f5cb679949b2e0f199cde",
       "artifact": {
-        "name": "xim-index-d2x-ccc5ac1.tar.gz",
-        "sha256": "64c53832e2a2602d9a8fb5edf5612cff0e24e508d3438a6eb0b2431bc2682985",
-        "size": 9243
+        "name": "xim-index-d2x-2026.12.5.3.tar.gz",
+        "sha256": "1ee3ed66dc7856e28670cc5a71e1e827766b4aceb86e51974fc3f5f1f1b78a44",
+        "size": 9337
       },
       "requires": {},
       "signature": null,
       "history": [
+        {
+          "index_version": "2026.12.5.3",
+          "generated_at": "2026-12-05T19:29:19Z",
+          "artifact": {
+            "name": "xim-index-d2x-2026.12.5.3.tar.gz",
+            "sha256": "1ee3ed66dc7856e28670cc5a71e1e827766b4aceb86e51974fc3f5f1f1b78a44",
+            "size": 9337
+          }
+        },
         {
           "index_version": "ccc5ac1",
           "generated_at": "2026-12-05T10:52:07Z",
@@ -166,29 +175,20 @@
             "sha256": "5ae054375224dfa6250311864b05dce999701e0c1e1e6748837f53f47e5d6c3a",
             "size": 9265
           }
-        },
-        {
-          "index_version": "2026.11.17.2",
-          "generated_at": "2026-11-17T13:38:05Z",
-          "artifact": {
-            "name": "xim-index-d2x-2026.11.17.2.tar.gz",
-            "sha256": "bd5938d834860c805c0db77187729275aa73ff5025f9d723c36957e7b8b94167",
-            "size": 9265
-          }
         }
       ],
       "history_truncated": false
     },
     "xim": {
       "format_version": 1,
-      "index_version": "c59795ad",
+      "index_version": "2026.12.5.3",
       "index_name": "xim",
-      "generated_at": "2026-12-05T18:53:13Z",
+      "generated_at": "2026-12-05T19:29:18Z",
       "source_commit": "c59795ad98417a87ce9652bd9d9caf98a71da6f9",
       "artifact": {
-        "name": "xim-index-c59795ad.tar.gz",
-        "sha256": "a46728ff3d598d98ca358a469c4b08eceb840d5e2fe95d5812f840b30a0de534",
-        "size": 3783020
+        "name": "xim-index-2026.12.5.3.tar.gz",
+        "sha256": "a3f6f1d4139bac8a4fd86a4c46624d161a7a95936114bc70e439f14d2e21b37d",
+        "size": 3825578
       },
       "requires": {
         "xlings": {
@@ -197,6 +197,20 @@
       },
       "signature": null,
       "history": [
+        {
+          "index_version": "2026.12.5.3",
+          "generated_at": "2026-12-05T19:29:18Z",
+          "artifact": {
+            "name": "xim-index-2026.12.5.3.tar.gz",
+            "sha256": "a3f6f1d4139bac8a4fd86a4c46624d161a7a95936114bc70e439f14d2e21b37d",
+            "size": 3825578
+          },
+          "requires": {
+            "xlings": {
+              "min": "2026.12.5.1"
+            }
+          }
+        },
         {
           "index_version": "c59795ad",
           "generated_at": "2026-12-05T18:53:13Z",
@@ -296,20 +310,6 @@
           }
         },
         {
-          "index_version": "37d98ba4",
-          "generated_at": "2026-12-05T02:14:30Z",
-          "artifact": {
-            "name": "xim-index-37d98ba4.tar.gz",
-            "sha256": "ebf4b630927df92e7748cdc2cbbf03c63a503197d085413d0fe6b5485c38e6c9",
-            "size": 3691583
-          },
-          "requires": {
-            "xlings": {
-              "min": "2026.10.10.2"
-            }
-          }
-        },
-        {
           "index_version": "2026.11.21.1",
           "generated_at": "2026-11-21T06:55:00Z",
           "artifact": {
@@ -337,18 +337,27 @@
     },
     "scode": {
       "format_version": 1,
-      "index_version": "af3f00a",
+      "index_version": "2026.12.5.3",
       "index_name": "scode",
-      "generated_at": "2026-12-05T10:51:34Z",
+      "generated_at": "2026-12-05T19:29:19Z",
       "source_commit": "af3f00af1eaadabd556cd6214b4557606065bd37",
       "artifact": {
-        "name": "xim-index-scode-af3f00a.tar.gz",
-        "sha256": "98383cac2b6a34dd23b00a891b6bc69e848d5b4711d21b4fa9de584196db4088",
-        "size": 11551
+        "name": "xim-index-scode-2026.12.5.3.tar.gz",
+        "sha256": "1523b7a1482dfdf2c3f147848ca3f7bc493e6a880277e67d4ff75eaeca3c5d5c",
+        "size": 11685
       },
       "requires": {},
       "signature": null,
       "history": [
+        {
+          "index_version": "2026.12.5.3",
+          "generated_at": "2026-12-05T19:29:19Z",
+          "artifact": {
+            "name": "xim-index-scode-2026.12.5.3.tar.gz",
+            "sha256": "1523b7a1482dfdf2c3f147848ca3f7bc493e6a880277e67d4ff75eaeca3c5d5c",
+            "size": 11685
+          }
+        },
         {
           "index_version": "af3f00a",
           "generated_at": "2026-12-05T10:51:34Z",
@@ -411,21 +420,12 @@
             "sha256": "04dc1a440b57e3aa2167c4a212d0557c2b7f953b1f09d34a4878cebf5c72ccd5",
             "size": 11620
           }
-        },
-        {
-          "index_version": "2026.11.17.2",
-          "generated_at": "2026-11-17T13:38:04Z",
-          "artifact": {
-            "name": "xim-index-scode-2026.11.17.2.tar.gz",
-            "sha256": "8280b9172ae9be789402956be003429ec9c776972f6e9532a27175e448bfc1ce",
-            "size": 11620
-          }
         }
       ],
       "history_truncated": false
     }
   },
   "client_latest": {
-    "xlings": "2026.12.5.2"
+    "xlings": "2026.12.5.3"
   }
 }
