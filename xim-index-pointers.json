@@ -181,14 +181,14 @@
     },
     "xim": {
       "format_version": 1,
-      "index_version": "61a4884f",
+      "index_version": "3ff3e9a8",
       "index_name": "xim",
-      "generated_at": "2027-01-01T13:36:40Z",
-      "source_commit": "61a4884f5cb9f8dba5299b23647e2ad39ff51704",
+      "generated_at": "2027-01-01T14:47:08Z",
+      "source_commit": "3ff3e9a87ee8ec2a2eeaa29aba9bc0a963d86929",
       "artifact": {
-        "name": "xim-index-61a4884f.tar.gz",
-        "sha256": "563c5b0be190f71981ffb1ee2a2d1520751288c0b60da8745d5f0220d9d8c579",
-        "size": 4340148
+        "name": "xim-index-3ff3e9a8.tar.gz",
+        "sha256": "4e0f68c97f62a2c0f6bb50f829e5b2595a66408f20f27a3870828dfe28e0d189",
+        "size": 4351323
       },
       "requires": {
         "xlings": {
@@ -197,6 +197,20 @@
       },
       "signature": null,
       "history": [
+        {
+          "index_version": "3ff3e9a8",
+          "generated_at": "2027-01-01T14:47:08Z",
+          "artifact": {
+            "name": "xim-index-3ff3e9a8.tar.gz",
+            "sha256": "4e0f68c97f62a2c0f6bb50f829e5b2595a66408f20f27a3870828dfe28e0d189",
+            "size": 4351323
+          },
+          "requires": {
+            "xlings": {
+              "min": "2026.12.20.1"
+            }
+          }
+        },
         {
           "index_version": "61a4884f",
           "generated_at": "2027-01-01T13:36:40Z",
@@ -288,20 +302,6 @@
             "name": "xim-index-3064f855.tar.gz",
             "sha256": "14b3917890eed4cd49353cf5192c1f29e5d0c2926d9facb802fd857a592d99f0",
             "size": 4327190
-          },
-          "requires": {
-            "xlings": {
-              "min": "2026.12.20.1"
-            }
-          }
-        },
-        {
-          "index_version": "db279f8e",
-          "generated_at": "2027-01-01T06:28:04Z",
-          "artifact": {
-            "name": "xim-index-db279f8e.tar.gz",
-            "sha256": "f1f293f335a48ade4b5c2cbce4dae78bcd98c1a0b97db6b72e7ec68f5ead6656",
-            "size": 4327015
           },
           "requires": {
             "xlings": {
@@ -482,6 +482,6 @@
     }
   },
   "client_latest": {
-    "xlings": "2027.1.2.1"
+    "xlings": "2027.1.2.2"
   }
 }
