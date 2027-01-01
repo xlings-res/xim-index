@@ -181,14 +181,14 @@
     },
     "xim": {
       "format_version": 1,
-      "index_version": "2027.1.2.2",
+      "index_version": "ba0e7a2b",
       "index_name": "xim",
-      "generated_at": "2027-01-01T14:37:22Z",
-      "source_commit": "aa5378c0d8fb1ab0b8e1517fccdcce400fc6754a",
+      "generated_at": "2027-01-01T14:55:19Z",
+      "source_commit": "ba0e7a2bb2833bed9111334a98a6181a5155b6a9",
       "artifact": {
-        "name": "xim-index-2027.1.2.2.tar.gz",
-        "sha256": "b611946f8c4b1f05db55912e37b1232e03263201db91f7b512143036b524b613",
-        "size": 4393540
+        "name": "xim-index-ba0e7a2b.tar.gz",
+        "sha256": "12b7518679914e00dbaa4937329b0e31512c8868e1bf794c0b49517857597127",
+        "size": 4351246
       },
       "requires": {
         "xlings": {
@@ -197,6 +197,20 @@
       },
       "signature": null,
       "history": [
+        {
+          "index_version": "ba0e7a2b",
+          "generated_at": "2027-01-01T14:55:19Z",
+          "artifact": {
+            "name": "xim-index-ba0e7a2b.tar.gz",
+            "sha256": "12b7518679914e00dbaa4937329b0e31512c8868e1bf794c0b49517857597127",
+            "size": 4351246
+          },
+          "requires": {
+            "xlings": {
+              "min": "2026.12.20.1"
+            }
+          }
+        },
         {
           "index_version": "2027.1.2.2",
           "generated_at": "2027-01-01T14:37:22Z",
@@ -288,20 +302,6 @@
             "name": "xim-index-c58f81b6.tar.gz",
             "sha256": "794f432a8a857777574ae22b3f937c5ce957b04ef8d2db262c83b9081a58a96b",
             "size": 4326717
-          },
-          "requires": {
-            "xlings": {
-              "min": "2026.12.20.1"
-            }
-          }
-        },
-        {
-          "index_version": "8110b1ec",
-          "generated_at": "2027-01-01T07:28:45Z",
-          "artifact": {
-            "name": "xim-index-8110b1ec.tar.gz",
-            "sha256": "4051b858c938f7faf398af04230cdcbc67283f15ac3111b01cbeeaee49e30259",
-            "size": 4327197
           },
           "requires": {
             "xlings": {
